@@ -1,0 +1,31 @@
+{
+  "name": "@bytes4run/anigo",
+  "version": "1.0.0",
+  "description": "Simple anime creator using hyperframes, gsap, and three.js",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "keywords": [],
+  "author": "Bytes4Run",
+  "license": "MIT",
+  "dependencies": {
+    "@astrojs/check": "^0.9.9",
+    "@astrojs/node": "^10.1.3",
+    "@astrojs/react": "^5.0.7",
+    "@tailwindcss/vite": "^4.3.0",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "astro": "^6.4.4",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "hyperframes": "^0.6.0",
+    "three": "^0.184.0"
+  }
+}
